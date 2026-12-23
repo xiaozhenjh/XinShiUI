@@ -1,20 +1,41 @@
 {
   "name": "xinshi-ui",
-  "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
+  "description": "XinShiUI - 基于 React 与 Motion 的现代 UI 组件库",
+  "license": "MIT",
   "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/index.js",
+    "dist/index.cjs",
+    "dist/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "dev": "vite --port 3000 --host 0.0.0.0",
-    "build": "vite build",
+    "build:lib": "vite build --config vite.config.lib.ts && tsc -p tsconfig.lib.json",
+    "build:site": "vite build",
+    "build": "npm run build:lib && npm run build:site",
     "lint": "tsc --noEmit && eslint .",
     "preview": "vite preview --port 3000 --host 0.0.0.0"
   },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
   "dependencies": {
-    "lucide-react": "^0.511.0",
-    "motion": "^12.12.1",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "sucrase": "^3.35.1"
+    "motion": "^12.12.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.27.0",
@@ -26,8 +47,13 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.0.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sucrase": "^3.35.1",
     "tailwindcss": "^4.1.7",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.32.1"
   }
 }
+
