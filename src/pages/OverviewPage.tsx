@@ -17,10 +17,11 @@ import { CodeBlock } from '../components/CodeBlock';
 
 interface OverviewPageProps {
   onNavigate: (page: AppPage) => void;
+  onOpenDoc: (path: string) => void;
 }
 
 const QUICK_START_CODE = `import { useState } from 'react';
-import { NCSButton, NCSCard, NCSInput } from '@xinshi-ui';
+import { NCSButton, NCSCard, NCSInput } from '@xinshisoft/ui';
 
 export function ProfileCard() {
   const [name, setName] = useState('');
@@ -40,7 +41,7 @@ export function ProfileCard() {
   );
 }`;
 
-export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
+export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate, onOpenDoc }) => {
   const [mode, setMode] = useState('standard');
   const [notify, setNotify] = useState(true);
   const [volume, setVolume] = useState(72);
@@ -75,6 +76,13 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
             </NCSButton>
             <NCSButton
               variant="outline"
+              onClick={() => onOpenDoc('/doc')}
+              className="whitespace-nowrap shrink-0"
+            >
+              阅读文档
+            </NCSButton>
+            <NCSButton
+              variant="ghost"
               onClick={() => onNavigate('playground')}
               icon={<NCSSendIcon size={15} />}
               className="whitespace-nowrap shrink-0"
@@ -210,6 +218,13 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate }) => {
             className="hover:text-slate-900 dark:hover:text-white transition-colors cursor-pointer"
           >
             组件
+          </button>
+          <button
+            type="button"
+            onClick={() => onOpenDoc('/doc')}
+            className="hover:text-slate-900 dark:hover:text-white transition-colors cursor-pointer"
+          >
+            文档
           </button>
           <button
             type="button"

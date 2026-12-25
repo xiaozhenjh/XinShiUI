@@ -46,7 +46,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       isLoading: false,
       disabled: false,
     },
-    generateCode: (p) => `import { NCSButton } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSButton } from '@xinshisoft/ui';
 
 <NCSButton variant="${p.variant}" size="${p.size}">
   ${p.children}
@@ -71,7 +71,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       tooltip: '刷新数据',
       disabled: false,
     },
-    generateCode: (p) => `import { NCSIconButton, NCSRefreshIcon } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSIconButton, NCSRefreshIcon } from '@xinshisoft/ui';
 
 <NCSIconButton variant="${p.variant}" size="${p.size}" tooltip="${p.tooltip}">
   <NCSRefreshIcon size={16} />
@@ -91,7 +91,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       { name: 'copied', type: 'boolean', defaultValue: '-', description: 'NCSCopyIcon 复制态' },
     ],
     defaultProps: {},
-    generateCode: () => `import { NCSButton, NCSArrowIcon, NCSRefreshIcon, NCSSendIcon } from '@xinshi-ui';
+    generateCode: () => `import { NCSButton, NCSArrowIcon, NCSRefreshIcon, NCSSendIcon } from '@xinshisoft/ui';
 
 <div className="flex flex-wrap gap-3">
   <NCSButton icon={<NCSArrowIcon direction="left" />}>返回</NCSButton>
@@ -120,7 +120,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       showLeftIcon: true,
       disabled: false,
     },
-    generateCode: (p) => `import { NCSInput } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSInput } from '@xinshisoft/ui';
 
 <NCSInput
   label="${p.label}"
@@ -147,7 +147,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       enabled: true,
       disabled: false,
     },
-    generateCode: (p) => `import { NCSToggle } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSToggle } from '@xinshisoft/ui';
 
 <NCSToggle
   label="${p.label}"
@@ -173,7 +173,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       checked: true,
       disabled: false,
     },
-    generateCode: (p) => `import { NCSCheckbox } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSCheckbox } from '@xinshisoft/ui';
 
 <NCSCheckbox
   label="${p.label}"
@@ -203,7 +203,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       unit: '%',
       disabled: false,
     },
-    generateCode: (p) => `import { NCSSlider } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSSlider } from '@xinshisoft/ui';
 
 <NCSSlider
   label="${p.label}"
@@ -235,7 +235,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       step: 1,
       disabled: false,
     },
-    generateCode: (p) => `import { NCSNumberStepper } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSNumberStepper } from '@xinshisoft/ui';
 
 <NCSNumberStepper
   label="${p.label}"
@@ -263,7 +263,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       compact: false,
       disabled: false,
     },
-    generateCode: (p) => `import { NCSSegmented } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSSegmented } from '@xinshisoft/ui';
 
 <NCSSegmented
   label="${p.label}"
@@ -298,7 +298,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       clearable: true,
       disabled: false,
     },
-    generateCode: (p) => `import { NCSSelect } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSSelect } from '@xinshisoft/ui';
 
 <NCSSelect
   label="${p.label}"
@@ -331,7 +331,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       showAction: true,
       clickable: false,
     },
-    generateCode: (p) => `import { NCSCard, NCSButton } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSCard, NCSButton } from '@xinshisoft/ui';
 
 <NCSCard
   title="${p.title}"
@@ -361,7 +361,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       center: false,
       showActions: true,
     },
-    generateCode: (p) => `import { NCSHeader, NCSButton } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSHeader, NCSButton } from '@xinshisoft/ui';
 
 <NCSHeader
   title="${p.title}"
@@ -386,7 +386,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       defaultExpanded: true,
       showBadge: false,
     },
-    generateCode: (p) => `import { NCSAccordion } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSAccordion } from '@xinshisoft/ui';
 
 <NCSAccordion title="${p.title}" defaultExpanded>
   <p className="text-xs text-slate-600 dark:text-slate-300">
@@ -408,7 +408,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       isOpen: true,
       contentText: '展开面板内容区域',
     },
-    generateCode: () => `import { NCSAnimatedPanel } from '@xinshi-ui';
+    generateCode: () => `import { NCSAnimatedPanel } from '@xinshisoft/ui';
 
 <NCSAnimatedPanel isOpen={isOpen}>
   <div className="p-4 rounded-xl border border-slate-200 dark:border-neutral-800">
@@ -432,7 +432,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       size: 'sm',
       dot: true,
     },
-    generateCode: (p) => `import { NCSBadge } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSBadge } from '@xinshisoft/ui';
 
 <NCSBadge variant="${p.variant}" size="${p.size}" dot>
   ${p.children}
@@ -454,7 +454,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       variant: 'info',
       closable: true,
     },
-    generateCode: (p) => `import { NCSAlert } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSAlert } from '@xinshisoft/ui';
 
 <NCSAlert variant="${p.variant}" title="${p.title}" onClose={onClose}>
   ${p.children}
@@ -484,7 +484,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       striped: true,
       showPercentage: true,
     },
-    generateCode: (p) => `import { NCSProgressBar } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSProgressBar } from '@xinshisoft/ui';
 
 <NCSProgressBar
   label="${p.label}"
@@ -508,7 +508,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       size: 'md',
       label: '加载中',
     },
-    generateCode: (p) => `import { NCSSpinner } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSSpinner } from '@xinshisoft/ui';
 
 <NCSSpinner size="${p.size}" label="${p.label}" />`,
   },
@@ -528,7 +528,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       description: '点击下方按钮创建第一条数据。',
       showAction: true,
     },
-    generateCode: (p) => `import { NCSEmptyState, NCSButton } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSEmptyState, NCSButton } from '@xinshisoft/ui';
 
 <NCSEmptyState
   title="${p.title}"
@@ -549,7 +549,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       orientation: 'horizontal',
       label: '其他选项',
     },
-    generateCode: (p) => `import { NCSDivider } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSDivider } from '@xinshisoft/ui';
 
 <NCSDivider orientation="${p.orientation}" label="${p.label}" />`,
   },
@@ -567,7 +567,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       content: '复制文本内容',
       position: 'top',
     },
-    generateCode: (p) => `import { NCSTooltip, NCSButton } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSTooltip, NCSButton } from '@xinshisoft/ui';
 
 <NCSTooltip content="${p.content}" position="${p.position}">
   <NCSButton variant="outline">悬停查看</NCSButton>
@@ -588,7 +588,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       compact: false,
       disableThird: false,
     },
-    generateCode: () => `import { NCSTabs } from '@xinshi-ui';
+    generateCode: () => `import { NCSTabs } from '@xinshisoft/ui';
 
 <NCSTabs
   activeTab={activeTab}
@@ -615,7 +615,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       closeOnEsc: true,
       title: '新建项目',
     },
-    generateCode: (p) => `import { NCSModal, NCSHeader, NCSButton } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSModal, NCSHeader, NCSButton } from '@xinshisoft/ui';
 
 <NCSModal isOpen={isOpen} onClose={onClose} className="p-6 max-w-md w-full">
   <NCSHeader title="${p.title}" />
@@ -645,7 +645,7 @@ export const COMPONENT_REGISTRY: ComponentSpec[] = [
       confirmText: '确认删除',
       cancelText: '取消',
     },
-    generateCode: (p) => `import { NCSConfirmDialog } from '@xinshi-ui';
+    generateCode: (p) => `import { NCSConfirmDialog } from '@xinshisoft/ui';
 
 <NCSConfirmDialog
   isOpen={isOpen}

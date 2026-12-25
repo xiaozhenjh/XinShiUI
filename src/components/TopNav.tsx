@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { NCSMenuIcon, NCSThemeIcon } from '@ncs-ui';
 
-export type AppPage = 'overview' | 'components' | 'playground' | 'motion';
+export type AppPage = 'overview' | 'components' | 'docs' | 'playground' | 'motion';
 
 interface TopNavProps {
   currentPage: AppPage;
@@ -13,6 +13,7 @@ interface TopNavProps {
 const NAV_ITEMS: { id: AppPage; label: string }[] = [
   { id: 'overview', label: '首页' },
   { id: 'components', label: '组件' },
+  { id: 'docs', label: '文档' },
   { id: 'playground', label: '演练场' },
   { id: 'motion', label: '动效' },
 ];

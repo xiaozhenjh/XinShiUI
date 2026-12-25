@@ -21,7 +21,7 @@ interface PlaygroundPageProps {
 }
 
 const DEFAULT_PLAYGROUND_CODE = `import { useState } from 'react';
-import { NCSButton, NCSCard, NCSInput, NCSToggle } from '@xinshi-ui';
+import { NCSButton, NCSCard, NCSInput, NCSToggle } from '@xinshisoft/ui';
 
 export default function App() {
   const [text, setText] = useState('');

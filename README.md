@@ -5,16 +5,16 @@
 ## 安装
 
 ```bash
-npm install xinshi-ui motion
+npm install @xinshisoft/ui motion
 ```
 
-> 注意：请确保项目中已安装 `react` 与 `react-dom`（>= 18.0.0）。
+> 请确保项目中已安装 `react` 与 `react-dom`（>= 18.0.0）。
 
 ## 快速上手
 
 ```tsx
 import React, { useState } from 'react';
-import { NCSButton, NCSCard, NCSSelect, NCSIconAnimated } from 'xinshi-ui';
+import { NCSButton, NCSCard, NCSSelect, NCSArrowIcon } from '@xinshisoft/ui';
 
 export function Example() {
   const [val, setVal] = useState('1');
@@ -33,7 +33,7 @@ export function Example() {
         />
         <NCSButton
           variant="primary"
-          icon={<NCSIconAnimated name="arrow" />}
+          icon={<NCSArrowIcon direction="right" />}
         >
           确认提交
         </NCSButton>
@@ -43,21 +43,19 @@ export function Example() {
 }
 ```
 
-## 组件列表
+## 文档
 
-- **Buttons**: `NCSButton`, `NCSIconButton`, `NCSButtonGroup`, `NCSSwitch`, `NCSToolbarAction`
-- **Icons**: `NCSIconAnimated`（支持 arrow、send、refresh、menu、lock 等点击动态 SVG 动画）
-- **Forms**: `NCSInput`, `NCSSearchBar`, `NCSSelect`, `NCSSlider`, `NCSStepper`
-- **Layout**: `NCSCard`, `NCSHeader`, `NCSAccordion`, `NCSAnimatedPanel`
-- **Modals & Overlays**: `NCSModal`, `NCSBottomSheet`, `NCSTabs`, `NCSSegmentedControl`
-- **Primitives**: `NCSBadge`, `NCSTag`, `NCSProgressBar`, `NCSKbd`
-- **Animations**: `NCSAnimations`
+所有文档均以 Markdown 源文件维护在 `doc/` 目录中：
+
+- 阅读版文档页面：`/doc/...`
+- 原始 Markdown 源码：`/doc/...md`
+- 详细索引见 [doc/index.md](./doc/index.md)
 
 ## 本地开发
 
-- 启动演示站点：`npm run dev`
+- 启动演示与文档站点：`npm run dev`
 - 构建组件库（ESM/CJS 与类型声明）：`npm run build:lib`
-- 构建演示站点：`npm run build:site`
+- 构建演示与文档站点：`npm run build:site`
 - 完整构建：`npm run build`
 
 ## 许可证
